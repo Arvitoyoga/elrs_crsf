@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/arvito/Downloads/elrs_crsf/build/CMakeFiles/bootloader
+/home/arvito/Downloads/elrs_crsf/build/CMakeFiles/bootloader.rule
+/home/arvito/Downloads/elrs_crsf/build/CMakeFiles/bootloader-complete.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/arvito/Downloads/elrs_crsf/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,0 +1,2 @@
+source /home/arvito/Downloads/elrs_crsf/build/bootloader/gdbinit/symbols
+source /home/arvito/Downloads/elrs_crsf/build/bootloader/gdbinit/connect
